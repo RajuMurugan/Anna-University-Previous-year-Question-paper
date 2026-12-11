@@ -1,0 +1,3 @@
+# Study2Success Question Papers — GitHub V1
+Static frontend preview. Upload the files in this folder to the root of a GitHub repository, then Settings > Pages > Deploy from a branch > main > / (root) > Save. Open the published URL. For local testing run `python -m http.server 8000` in this folder and open http://localhost:8000.
+All source CSV rows are retained as metadata, including repeated records. Original URLs are excluded. No PDF content, authentication, download or account storage is implemented. Do not upload the original CSV to the public repository. Production requires a secure server and permission to distribute papers.
