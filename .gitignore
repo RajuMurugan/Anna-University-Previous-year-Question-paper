@@ -1,0 +1,9 @@
+Private_Folder/
+private/
+pdfs/
+*.pdf
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
