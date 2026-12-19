@@ -1,0 +1,9 @@
+{
+  "name": "s2s-anna-university-pyqs",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {"start": "node server.mjs", "test": "node --test tests/api.test.mjs"},
+  "optionalDependencies": {"pdfjs-dist": "6.5.438", "@napi-rs/canvas": "^0.1.80"}
+}
